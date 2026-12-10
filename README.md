@@ -171,9 +171,8 @@ Do not fabricate screenshots — take them from the running app.
   `docs/test-walletB.json`)
 - `DEMO_SCRIPT.md` — ~2-minute demo script
 
-## Suggested GitHub repo
+## GitHub repo
 
 **`solana-portfolio-tracker`** — public repo under
-[`github.com/ajfaysal`](https://github.com/ajfaysal), e.g.
-`github.com/ajfaysal/solana-portfolio-tracker`. (Not created or pushed
-yet — this folder is prepared locally only.)
+[`github.com/ajfaysal`](https://github.com/ajfaysal), live at
+`github.com/ajfaysal/solana-portfolio-tracker`.
